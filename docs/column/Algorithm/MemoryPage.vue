@@ -155,6 +155,34 @@
                         <video src="/photos/v1.mp4" controls preload="metadata" style="width: 100%; height: 200px; object-fit: contain; border-radius: 8px;"></video>
                         <div class="photo-caption">脑婆脑婆  哎 ~</div>
                     </div>
+                    <div class="photo-card" @click="openPreview($event)">
+                        <img src="/photos/p31.jpg" alt="love" style="width: 100%; height: 200px; object-fit: contain;">
+                        <div class="photo-caption">全世界最美腻的脑婆大人 ~</div>
+                    </div>
+                    <div class="photo-card" @click="openPreview($event)">
+                        <img src="/photos/p32.jpg" alt="love" style="width: 100%; height: 200px; object-fit: contain;">
+                        <div class="photo-caption">趁我睡觉偷拍我 哼~</div>
+                    </div>
+                    <div class="photo-card" @click="openPreview($event)">
+                        <img src="/photos/p33.jpg" alt="love" style="width: 100%; height: 200px; object-fit: contain;">
+                        <div class="photo-caption">下个象棋绞尽脑汁的笨笨 真可爱呀 哈哈 ~</div>
+                    </div>
+                    <div class="photo-card" @click="openPreview($event)">
+                        <img src="/photos/p34.jpg" alt="love" style="width: 100%; height: 200px; object-fit: contain;">
+                        <div class="photo-caption">这就是不听话的下场  怕不怕 ~</div>
+                    </div>
+                    <div class="photo-card" @click="openPreview($event)">
+                        <img src="/photos/p35.jpg" alt="love" style="width: 100%; height: 200px; object-fit: contain;">
+                        <div class="photo-caption">我脑婆笑起来美吧  嘿嘿 我的 ~</div>
+                    </div>
+                    <div class="photo-card" @click="openPreview($event)">
+                        <img src="/photos/p36.jpg" alt="love" style="width: 100%; height: 200px; object-fit: contain;">
+                        <div class="photo-caption">在松兰山海上漂着的我们 一起比心♥️ ~</div>
+                    </div>
+                    <div class="photo-card" @click="openPreview($event)">
+                        <img src="/photos/p37.jpg" alt="love" style="width: 100%; height: 200px; object-fit: contain;">
+                        <div class="photo-caption">在海上漂着晒着太阳真好 有你在身边更好~</div>
+                    </div>
                 </div>
             </div>
 
@@ -190,6 +218,11 @@
                         <div class="timeline-dot"></div>
                         <div class="timeline-date">钰儿脑婆生日 · 20261010</div>
                         <div class="timeline-content">一岁一礼,一寸欢喜,脑婆生日快乐呀!</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">第500天 · 20261206</div>
+                        <div class="timeline-content">500天 我们在宁波度过的 又去了松兰山看海 在海上漂了好久 晒着太阳的脑婆呼呼了 我们去吃了很久以前 海底捞 还有邦东炸鸡 还有那个米糕 红豆糕 还去按摩啦 那个新出的剧不错 到时候跟脑婆一起追剧  宝宝 500天啦 我好爱你呀!</div>
                     </div>
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
